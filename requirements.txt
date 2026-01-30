@@ -1,0 +1,13 @@
+torch
+numpy
+opencv-python
+scipy
+albumentations
+tqdm
+face-alignment
+lpips
+argparse
+librosa
+lws
+tensorflow
+face-detection
